@@ -26184,6 +26184,111 @@
     },
     {
       "@type": "dcat:Dataset",
+      "identifier": "https://www.arcgis.com/home/item.html?id=4b355c2e17ae458bbcef650359c81515",
+      "landingPage": "https://www.datakhk.cz/pages/4b355c2e17ae458bbcef650359c81515",
+      "title": "Parti Party 2023",
+      "description": "TUTO POLOŽKU NEMAŽTE ANI NEUPRAVUJTE. Tuto položku spravuje aplikace ArcGIS Hub. Chcete-li udělat změny na této stránce, navštivte https://KHK-GIS.hub.arcgis.com:/overview/edit.",
+      "keyword": [
+        ""
+      ],
+      "issued": "2023-08-16T07:38:13.000Z",
+      "modified": "2025-10-31T09:04:40.000Z",
+      "publisher": {
+        "name": "{{source}}",
+        "source": "{{source}}"
+      },
+      "contactPoint": {
+        "@type": "vcard:Contact",
+        "fn": "Tomas_Slezak_DATAKHK",
+        "hasEmail": "{{orgContactEmail}}"
+      },
+      "accessLevel": "public",
+      "spatial": "14.7517,50.0213,16.8722,50.7971",
+      "license": "{{licenseInfo}}",
+      "metadata": {
+        "Esri": {
+          "ArcGISFormat": 1,
+          "ArcGISProfile": "DCPLUS",
+          "CreaDate": 20230816,
+          "CreaTime": 7381300,
+          "ModDate": 20251031,
+          "ModTime": 7381300,
+          "DataProperties": {
+            "itemProps": {
+              "portalDetails": {
+                "thumbnailURL": "https://www.arcgis.com/sharing/rest/content/items/4b355c2e17ae458bbcef650359c81515/info/thumbnail/thumbnail_thumbnail_thumbnail_thumbnail_thumbnail_thumbnail_thumbnail_thumbnail_thumbnail_ago_downloaded.png",
+                "itemDetailsURL": "https://www.arcgis.com/home/item.html?id=4b355c2e17ae458bbcef650359c81515",
+                "itemIdentifier": "4b355c2e17ae458bbcef650359c81515",
+                "itemType": "Hub Page",
+                "resourceURL": "https://www.arcgis.com/sharing/rest/content/items/4b355c2e17ae458bbcef650359c81515/data"
+              }
+            }
+          }
+        },
+        "dataIdInfo": {
+          "idCitation": {
+            "resTitle": "Parti Party 2023"
+          },
+          "searchKeys": {
+            "keyword": ""
+          },
+          "idAbs": "TUTO POLOŽKU NEMAŽTE ANI NEUPRAVUJTE. Tuto položku spravuje aplikace ArcGIS Hub. Chcete-li udělat změny na této stránce, navštivte https://KHK-GIS.hub.arcgis.com:/overview/edit.",
+          "dataExt": {
+            "geoEle": {
+              "GeoBndBox": {
+                "westBL": {
+                  "#value": 14.751699020212678,
+                  "@_Sync": "FALSE"
+                },
+                "eastBL": {
+                  "#value": 16.87221357744177,
+                  "@_Sync": "FALSE"
+                },
+                "northBL": {
+                  "#value": 50.797134482590984,
+                  "@_Sync": "FALSE"
+                },
+                "southBL": {
+                  "#value": 50.02132782155252,
+                  "@_Sync": "FALSE"
+                },
+                "exTypeCode": {
+                  "#value": 1,
+                  "@_Sync": "TRUE"
+                }
+              }
+            }
+          }
+        },
+        "mdFileID": "4b355c2e17ae458bbcef650359c81515",
+        "distInfo": {
+          "distTranOps": {
+            "onLineSrc": {
+              "linkage": "https://www.arcgis.com/sharing/rest/content/items/4b355c2e17ae458bbcef650359c81515/data"
+            }
+          },
+          "distFormat": {
+            "formatName": "Hub Page"
+          }
+        },
+        "@_xml:lang": "en"
+      },
+      "category": [],
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "title": "ArcGIS Hub Dataset",
+          "format": "Web Page",
+          "mediaType": "text/html",
+          "accessURL": "https://www.datakhk.cz/pages/4b355c2e17ae458bbcef650359c81515"
+        }
+      ],
+      "theme": [
+        "geospatial"
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
       "identifier": "https://www.arcgis.com/home/item.html?id=4b8edb51b45543e68f247171b2a54063",
       "landingPage": "https://www.datakhk.cz/pages/4b8edb51b45543e68f247171b2a54063",
       "title": "IT projekt roku 2023",
@@ -61675,111 +61780,6 @@
           "format": "Web Page",
           "mediaType": "text/html",
           "accessURL": "https://www.datakhk.cz/pages/b1218551593b49548f21378cf956d749"
-        }
-      ],
-      "theme": [
-        "geospatial"
-      ]
-    },
-    {
-      "@type": "dcat:Dataset",
-      "identifier": "https://www.arcgis.com/home/item.html?id=b1819283b62d4197b1385a099f9c82e4",
-      "landingPage": "https://www.datakhk.cz/pages/b1819283b62d4197b1385a099f9c82e4",
-      "title": "Quality innovation award",
-      "description": "TUTO POLOŽKU NEMAŽTE ANI NEUPRAVUJTE. Tuto položku spravuje aplikace ArcGIS Hub. Chcete-li udělat změny na této stránce, navštivte https://KHK-GIS.hub.arcgis.com:/overview/edit.",
-      "keyword": [
-        ""
-      ],
-      "issued": "2023-02-24T07:29:58.000Z",
-      "modified": "2025-10-31T09:07:24.000Z",
-      "publisher": {
-        "name": "{{source}}",
-        "source": "{{source}}"
-      },
-      "contactPoint": {
-        "@type": "vcard:Contact",
-        "fn": "Tomas_Slezak_DATAKHK",
-        "hasEmail": "{{orgContactEmail}}"
-      },
-      "accessLevel": "public",
-      "spatial": "14.7517,50.0213,16.8722,50.7971",
-      "license": "{{licenseInfo}}",
-      "metadata": {
-        "Esri": {
-          "ArcGISFormat": 1,
-          "ArcGISProfile": "DCPLUS",
-          "CreaDate": 20230224,
-          "CreaTime": 7295800,
-          "ModDate": 20251031,
-          "ModTime": 7295800,
-          "DataProperties": {
-            "itemProps": {
-              "portalDetails": {
-                "thumbnailURL": "https://www.arcgis.com/sharing/rest/content/items/b1819283b62d4197b1385a099f9c82e4/info/thumbnail/thumbnail_thumbnail_thumbnail_thumbnail_thumbnail_thumbnail_thumbnail_thumbnail_ago_downloaded.png",
-                "itemDetailsURL": "https://www.arcgis.com/home/item.html?id=b1819283b62d4197b1385a099f9c82e4",
-                "itemIdentifier": "b1819283b62d4197b1385a099f9c82e4",
-                "itemType": "Hub Page",
-                "resourceURL": "https://www.arcgis.com/sharing/rest/content/items/b1819283b62d4197b1385a099f9c82e4/data"
-              }
-            }
-          }
-        },
-        "dataIdInfo": {
-          "idCitation": {
-            "resTitle": "Quality innovation award"
-          },
-          "searchKeys": {
-            "keyword": ""
-          },
-          "idAbs": "TUTO POLOŽKU NEMAŽTE ANI NEUPRAVUJTE. Tuto položku spravuje aplikace ArcGIS Hub. Chcete-li udělat změny na této stránce, navštivte https://KHK-GIS.hub.arcgis.com:/overview/edit.",
-          "dataExt": {
-            "geoEle": {
-              "GeoBndBox": {
-                "westBL": {
-                  "#value": 14.751699020212678,
-                  "@_Sync": "FALSE"
-                },
-                "eastBL": {
-                  "#value": 16.87221357744177,
-                  "@_Sync": "FALSE"
-                },
-                "northBL": {
-                  "#value": 50.797134482590984,
-                  "@_Sync": "FALSE"
-                },
-                "southBL": {
-                  "#value": 50.02132782155252,
-                  "@_Sync": "FALSE"
-                },
-                "exTypeCode": {
-                  "#value": 1,
-                  "@_Sync": "TRUE"
-                }
-              }
-            }
-          }
-        },
-        "mdFileID": "b1819283b62d4197b1385a099f9c82e4",
-        "distInfo": {
-          "distTranOps": {
-            "onLineSrc": {
-              "linkage": "https://www.arcgis.com/sharing/rest/content/items/b1819283b62d4197b1385a099f9c82e4/data"
-            }
-          },
-          "distFormat": {
-            "formatName": "Hub Page"
-          }
-        },
-        "@_xml:lang": "en"
-      },
-      "category": [],
-      "distribution": [
-        {
-          "@type": "dcat:Distribution",
-          "title": "ArcGIS Hub Dataset",
-          "format": "Web Page",
-          "mediaType": "text/html",
-          "accessURL": "https://www.datakhk.cz/pages/b1819283b62d4197b1385a099f9c82e4"
         }
       ],
       "theme": [
